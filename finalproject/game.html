@@ -23,10 +23,39 @@
         </nav>
     </header>
 
-    <section>
-        <h1>Game</h1>
-        <a href="this.html">This</a> <span>or</span> <a href="that.html">That</a>
-    </section>
+<section>
+
+    <h1>Which is the best protest slogan</h1>
+
+    <div class="duo">
+
+        <div class="choice">
+            <a class="choice-label" href="this.html">THIS</a>
+            <button type="button" class="play" data-audio="audio-this" aria-label="Play clip: this">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="5"/>
+                    <path class="icon-play" d="M40 28v44l34-22z" fill="currentColor"/>
+                    <path class="icon-pause" d="M38 30h8v40h-8zM54 30h8v40h-8z" fill="currentColor"/>
+                </svg>
+            </button>
+            <audio id="audio-this" src="audio/this.mp3" preload="none"></audio>
+        </div>
+
+        <div class="choice">
+            <a class="choice-label" href="that.html">THAT</a>
+            <button type="button" class="play" data-audio="audio-that" aria-label="Play clip: that">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="5"/>
+                    <path class="icon-play" d="M40 28v44l34-22z" fill="currentColor"/>
+                    <path class="icon-pause" d="M38 30h8v40h-8zM54 30h8v40h-8z" fill="currentColor"/>
+                </svg>
+            </button>
+            <audio id="audio-that" src="audio/that.mp3" preload="none"></audio>
+        </div>
+
+    </div>
+
+</section>
 
     <footer>
         <a class="home" href="index.html">HOME</a>
@@ -34,5 +63,6 @@
 
 </div>
 <script src="matrix.js"></script>
+<script src="game.js"></script>
 </body>
 </html>
