@@ -11,6 +11,9 @@ body {
   font: 400 1rem/1.5 "Outfit", Arial, sans-serif;
 }
 
+
+
+
 #wrapper {
   position: relative;
   z-index: 1;
@@ -18,8 +21,8 @@ body {
   margin: 50px;          
   min-height: calc(100vh - 100px);
   padding: clamp(16px, 3vw, 40px);
-  background: #38e3d8;
-  border: 3px solid white;
+  background: #9dece7;
+  border: 3px solid rgb(163, 5, 242);
   display: grid;
   grid-template-columns: 1fr clamp(150px, 18vw, 260px);
   grid-template-rows: auto 1fr;
@@ -81,7 +84,7 @@ header nav {
 .menuI_active,
 .btn[aria-current="page"] {
   background: blue;
-  box-shadow: 3px 0 #ff2bd6, -3px 0 #27e3ff;   /* constant red/cyan split */
+  box-shadow: 3px 0 #ff2bd6, -3px 0 #27e3ff;
   animation: glitch 1s infinite steps(1);
 }
 
@@ -238,7 +241,7 @@ p {
   place-items: center;
   background: #f4faf4;
   color: #4a4a4a;
-  border: 3px solid #d1d410;
+  border: 3px solid #bd4074;
   border-radius: 8px;
   cursor: pointer;
   padding: 0;
@@ -269,15 +272,15 @@ p {
   align-self: start;
   width: 85%;
   min-width: 0;
-  overflow-x: auto;
+  overflow-x: visible;
 }
 
 .stats table {
   width: 100%;
-  min-width: 350px;
+  min-width: 0;
   border-collapse: collapse;
-  font-size: 0.95rem;
-  table-layout: auto;
+  font-size: 0.85rem;
+  table-layout: fixed;
 }
 
 .stats caption {
@@ -306,6 +309,8 @@ p {
     min-width: 0;
 }
 
+
+
 .world-tables {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -324,13 +329,17 @@ p {
 
 .world-table table {
     width: 100%;
-    height: 100%;
+    height: auto;
     border-collapse: collapse;
-    table-layout: fixed;
+    table-layout: auto;
 }
 
 .world-table td {
     border: 1px solid black;
+    padding: 8px;
+    min-width: 60px;
+    height: 50px;
+    overflow-wrap: break-word;
 }
 
 /* Individual sizes and positions */
@@ -507,7 +516,7 @@ p {
   pointer-events: none;
 }
 
-/* Keep content above the wave */
+
 #wrapper > header,
 #wrapper > section,
 #wrapper > footer {

@@ -72,13 +72,13 @@
 </head>
 
 <body>
-    <!-- Everything inside the body is part of the visible webpage. -->
+   
 
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <filter id="wave" x="-5%" y="-5%" width="110%" height="110%">
 
-            <!-- Animated noise that drives the wobble. -->
+            
             <feTurbulence type="fractalNoise" baseFrequency="0.01 0.02" numOctaves="1" result="noise">
                 <animate attributeName="baseFrequency"
                          dur="4s"
@@ -86,10 +86,10 @@
                          repeatCount="indefinite" />
             </feTurbulence>
 
-            <!-- Warps the image using the noise. -->
+            
             <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" result="warped" />
 
-            <!-- Blurs the warped image, and the blur amount pulses between 1 and 3. -->
+            
             <feGaussianBlur in="warped" stdDeviation="2">
                 <animate attributeName="stdDeviation"
                          dur="2s"
@@ -99,8 +99,7 @@
         </filter>
     </svg>
 
-    <!-- Main wrapper: groups the page content together. -->
-    <!-- CSS uses #wrapper to control the overall width and centre the content. -->
+    
 <div id="wrapper">
     <svg class="animated-bg"
          xmlns="http://www.w3.org/2000/svg"
@@ -151,27 +150,24 @@
 </svg>
         
 
-        <!-- HEADER: contains the logo and navigation menu. -->
         <header>
 
-            <!-- NAV: contains links that help visitors move around the website. -->
+            
             <nav>
 
-                <!-- Logo: clicking the image takes the visitor to the linked page. -->
+                
                 <div class="logo">
                     <a href="#">
-                        <!-- The alt attribute describes the image for screen readers. -->
+                        
                         <img src="assets/logo.png" alt="Logo" width="110" height="50">
                     </a>
                 </div>
 
                 
-                <!-- Navigation links.
-                     CSS displays these horizontally on desktop
-                     and as a menu panel on smaller screens. -->
+                
                 <div class="menu1">
 
-                    <!-- The X button closes the mobile navigation menu. -->
+                    
                     <button type="button" class="close-menu" aria-label="Close navigation menu">
                         &times;
                     </button>
@@ -185,11 +181,11 @@
 
                 </div>
 
-                <!-- Hamburger button: displayed on mobile and tablet screens. -->
+                
                 <div class="hamburger-menu">
 
                     <button type="button" aria-label="Open navigation menu">
-                        <!-- Font Awesome displays the three horizontal menu lines. -->
+                        
                         <span class="fa fa-bars" aria-hidden="true"></span>
                     </button>
 
@@ -198,82 +194,56 @@
             </nav>
         </header>
 
-        <!-- SECTION: groups the main content of the page. -->
         <section>
 
             <div class="content">
 
             <div class="text">
-                <h1>WELCOME TO WEBSITE</h1>
+                <h1>WELCOME TO THE WEB SITE</h1>
 
                 <p class="intro">
-                    This is the intro! I completely underestimated how much work it would be to give a clear overview of the protests that have happened in so may different countries. So I had to take a step back, and I chose to highlight some photographs from each event that I find striking. Enjoy! 
-                    Please stay informed maybe I'll write an essay next semester or at least something, stay tuned......
-                    We're starting strong with  this picture from France!
+                    This is the intro! I completely underestimated how much work it would be to give a clear and complete overview of the protests that have happened in so may different countries. So I had to take a step back, and I chose to highlight some photographs from each event and give very brief overviews. Enjoy! 
+                    Please stay informed maybe I'll write an essay on recent social movements led by the youth next semester, stay tuned......
+                    
+                </p>
+                <p>
+                We're starting strong with this picture from France!
                 </p>
 
                 <p>
-                    <a href="menu2.html">Click here to get to part2</a>
+                    <a href="menu2.html">Some more intro if you click here</a>
                 </p>
             </div>
 
-            <img class="side-img" src="photos/FRANCE.jpeg" alt="Describe the image here">
+            <img class="side-img" src="photos/FRANCE.jpeg" alt="Protesters vs Police, France">
 
         </div>
 
             </article>
         </section>
-
-        <!-- FOOTER: contains social media icons and project credits. -->
-        <footer>
-
-            <!-- Groups the social icons and credits together. -->
-            
-
-        
-            <!-- End of social section. -->
-
-        </footer>
-        <!-- End of footer. -->
+    
 
     </div>
-    <!-- End of the main wrapper. -->
 
-
-    <!-- JAVASCRIPT:
-         Makes the mobile hamburger menu open and close.
-         JavaScript adds or removes a CSS class.
-         The CSS decides what the menu looks like when that class is present. -->
+ 
 
     <script>
-
-        // Wait until the HTML document has finished loading.
-        // This ensures the buttons exist before JavaScript tries to select them.
         document.addEventListener('DOMContentLoaded', () => {
 
-            // Find the hamburger button inside the mobile menu container.
             const hamburgerButton =
                 document.querySelector('.hamburger-menu button');
 
-            // Find the X button used to close the navigation menu.
+          
             const closeButton =
                 document.querySelector('.close-menu');
 
-            // Find the container holding the navigation links.
+    
             const menu1 =
                 document.querySelector('.menu1');
 
-
-            // When the hamburger button is clicked,
-            // add the class "menu-deployed" to the navigation menu.
-            // The CSS uses this class to make the menu visible.
             hamburgerButton.addEventListener('click', () => {
                 menu1.classList.add('menu-deployed');
             });
-
-
-            // When the X button is clicked,
-            // remove "menu-deployed" so the menu closes.
             closeButton.addEventListener('click', () => {
                 menu1.classList.remove('menu-deployed');
             });
@@ -281,8 +251,6 @@
         });
 
     </script>
-    <!-- End of JavaScript. -->
-
 
 <script src="matrix.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
